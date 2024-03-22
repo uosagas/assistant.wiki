@@ -1,8 +1,8 @@
 ## Turn
 
-`csharp
+```csharp
 Turn(direction)
-` 
+``` 
 
 **Parameters**
 * `direction`: The direction in which the player character should turn.
