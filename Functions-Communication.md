@@ -1,0 +1,166 @@
+## Say
+
+```lua
+Say(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+Say("This is an example!")
+```
+
+***
+
+## SayParty
+
+```lua
+SayParty(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayParty("This is an example!")
+```
+
+***
+
+## SayGuild
+
+```lua
+SayGuild(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayGuild("This is an example!")
+```
+
+***
+
+## SayAlliance
+
+```lua
+SayAlliance(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayAlliance("This is an example!")
+```
+
+***
+
+## SayWhisper
+
+```lua
+SayWhisper(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayWhisper("This is an example!")
+```
+
+***
+
+## SayYell
+
+```lua
+SayYell(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayYell("This is an example!")
+```
+
+***
+
+## SayChat
+
+```lua
+SayChat(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayChat("This is an example!")
+```
+
+***
+
+## SayEmote
+
+```lua
+SayEmote(message)
+```
+
+**Parameters**
+* `message`:
+
+**Returns**
+* `true`on success and `false`on failure
+
+**Example**
+```lua
+SayEmote("This is an example!")
+```
+
+***
+
+
+
+
+
+
+
+Say
+SayParty
+SayGuild
+SayAlliance
+SayWhisper
+SayYell
+SayChat
+SayEmote
