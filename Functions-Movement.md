@@ -6,7 +6,7 @@ Turn(direction)
 
 **Parameters**
 * `direction`: The direction in which the player character should turn.
-* expressions: `"north"`, `"south"`, `"east"`, `"west"` 
+* expressions: `"north"`, `"right"`, `"east"`, `"down"`, `"south"`, `"left"`, `"west"`, `"up"` 
 
 **Returns**
 *  `true` if the turning action is successful; otherwise, `false`.
