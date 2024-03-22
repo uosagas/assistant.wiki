@@ -24,7 +24,7 @@ SayParty(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
@@ -43,7 +43,7 @@ SayGuild(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
@@ -62,7 +62,7 @@ SayAlliance(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
@@ -81,7 +81,7 @@ SayWhisper(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
@@ -100,7 +100,7 @@ SayYell(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
@@ -119,7 +119,7 @@ SayChat(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
@@ -138,7 +138,7 @@ SayEmote(message)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
 
 **Returns**
 * `true`on success and `false`on failure
