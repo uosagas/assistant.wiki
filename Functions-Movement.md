@@ -1,12 +1,12 @@
-### Turn Methode
+## Turn Methode
 
 `
 Turn(direction)
 ` 
 
-- **Parameters:**
-  - `direction`: The direction in which the player character should turn.
-    - expressions: `north`, `south` 
+### Parameters
+`direction`: The direction in which the player character should turn.
+expressions: `north`, `south` 
 
 
 
