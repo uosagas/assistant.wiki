@@ -55,3 +55,18 @@ Run(direction)
 ```lua
 Run("north")
 ``` 
+
+***
+
+**Sample**
+```lua
+--Turn north
+Turn("north")
+--Walk 10 tiles to the north
+for i = 10,1,-1 
+do 
+   Walk("north") 
+end
+```
+
+
