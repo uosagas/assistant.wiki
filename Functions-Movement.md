@@ -1,4 +1,4 @@
-## Turn Methode
+## Turn
 
 `
 Turn(direction)
