@@ -5,7 +5,7 @@ Player.X
 ```
 
 **Returns**
-* The player's 
+* The player's X coordinate as numeric value
 
 ***
 
@@ -16,7 +16,7 @@ Player.Y
 ```
 
 **Returns**
-* The player's 
+* The player's Y coordinate as numeric value
 
 ***
 
@@ -27,7 +27,7 @@ Player.Z
 ```
 
 **Returns**
-* The player's 
+* The player's Z coordinate as numeric value
 
 ***
 
@@ -38,7 +38,7 @@ Player.PhysicalResistance
 ```
 
 **Returns**
-* The player's 
+* The player's armor as numeric value
 
 ***
 
@@ -49,7 +49,7 @@ Player.FireResistance
 ```
 
 **Returns**
-* The player's 
+* The player's fire resistance as numeric value
 
 ***
 
@@ -60,7 +60,7 @@ Player.ColdResistance
 ```
 
 **Returns**
-* The player's 
+* The player's cold resistance as numeric value
 
 ***
 
@@ -71,7 +71,7 @@ Player.PoisonResistance
 ```
 
 **Returns**
-* The player's 
+* The player's poison resistance as numeric value
 
 ***
 
@@ -82,7 +82,7 @@ Player.EnergyResistance
 ```
 
 **Returns**
-* The player's 
+* The player's energy resistance as numeric value
 
 ***
 
@@ -93,7 +93,7 @@ Player.Str
 ```
 
 **Returns**
-* The player's 
+* The player's strength as numeric value
 
 ***
 
@@ -104,7 +104,7 @@ Player.Dex
 ```
 
 **Returns**
-* The player's 
+* The player's dexterity as numeric value
 
 ***
 
@@ -115,7 +115,7 @@ Player.Int
 ```
 
 **Returns**
-* The player's 
+* The player's intelligence as numeric value
 
 ***
 
@@ -126,7 +126,7 @@ Player.Hits
 ```
 
 **Returns**
-* The player's 
+* The player's hits as numeric value
 
 ***
 
@@ -137,7 +137,7 @@ Player.HitsMax
 ```
 
 **Returns**
-* The player's 
+* The player's maximum reachable hits as numeric value
 
 ***
 
@@ -148,7 +148,7 @@ Player.DiffHits
 ```
 
 **Returns**
-* The player's 
+* The player's hits difference between hits and hits max as numeric value
 
 ***
 
@@ -159,7 +159,7 @@ Player.Stam
 ```
 
 **Returns**
-* The player's 
+* The player's stamina as numeric value
 
 ***
 
@@ -170,7 +170,7 @@ Player.MaxStam
 ```
 
 **Returns**
-* The player's 
+* The player's maximum reachable stamina as numeric value
 
 ***
 
@@ -181,7 +181,7 @@ Player.Mana
 ```
 
 **Returns**
-* The player's 
+* The player's mana as numeric value
 
 ***
 
@@ -192,7 +192,7 @@ Player.MaxMana
 ```
 
 **Returns**
-* The player's 
+* The player's maximum reachable mana as numeric value
 
 ***
 
@@ -203,7 +203,7 @@ Player.Followers
 ```
 
 **Returns**
-* The player's 
+* The player's follower amount
 
 ***
 
@@ -214,7 +214,7 @@ Player.MaxFollowers
 ```
 
 **Returns**
-* The player's 
+* The player's maximum follower amount
 
 ***
 
@@ -225,7 +225,7 @@ Player.Gold
 ```
 
 **Returns**
-* The player's 
+* The player's gold amount
 
 ***
 
@@ -236,7 +236,7 @@ Player.IsHidden
 ```
 
 **Returns**
-* The player's 
+* `true` if the player is hidden, otherwise `false` 
 
 ***
 
@@ -247,7 +247,7 @@ Player.Luck
 ```
 
 **Returns**
-* The player's 
+* The player's luck as numeric value
 
 ***
 
@@ -258,7 +258,7 @@ Player.TithingPoints
 ```
 
 **Returns**
-* The player's 
+* The player's tithing points as numeric value
 
 ***
 
@@ -269,7 +269,7 @@ Player.Weight
 ```
 
 **Returns**
-* The player's 
+* The player's weight as numeric value
 
 ***
 
@@ -280,7 +280,7 @@ Player.MaxWeight
 ```
 
 **Returns**
-* The player's 
+* The player's maximum reachable weight as numeric value
 
 ***
 
@@ -291,6 +291,6 @@ Player.DiffWeight
 ```
 
 **Returns**
-* The player's 
+* The player's difference between current and maximum weight as numeric value 
 
 
