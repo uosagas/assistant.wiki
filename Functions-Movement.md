@@ -4,7 +4,7 @@
 Turn(direction)
 ` 
 
-***Parameters***
+**Parameters**
 * `direction`: The direction in which the player character should turn.
 * expressions: `north`, `south`, `east`, `west` 
 
