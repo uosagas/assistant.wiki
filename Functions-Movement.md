@@ -1,6 +1,6 @@
 ## Turn
 
-```csharp
+```lua
 Turn(direction)
 ``` 
 
@@ -12,6 +12,6 @@ Turn(direction)
 *  `true` if the turning action is successful; otherwise, `false`.
 
 **Example**
-`
+```lua
 Turn("north")
-` 
+``` 
