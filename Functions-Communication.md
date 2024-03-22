@@ -1,11 +1,14 @@
 ## Say
 
 ```lua
-Say(message)
+Say(message, optionalArg1, optionalArg2, optionalArg3)
 ```
 
 **Parameters**
-* `message`:
+* `message`: alphanumeric value like `"Hello"` or numeric like `100`
+* `optionalArg1`: Hue like `1161`
+* `optionalArg2`: MessageType like `1,2, 3, 6, 7, 8, 9, 10, 13, 14, 15`
+* `optionalArg3`: Font like `0-9`
 
 **Returns**
 * `true`on success and `false`on failure
