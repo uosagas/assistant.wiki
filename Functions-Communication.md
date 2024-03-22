@@ -15,7 +15,7 @@ Say(message, optionalArg1, optionalArg2, optionalArg3)
 
 **Example**
 ```lua
-Say("This is an example!")
+Say("This is an example!", 1161, 2, 4)
 ```
 
 ***
