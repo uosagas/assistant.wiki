@@ -21,11 +21,13 @@ Finds a gump by searching for a specific text within its controls.
 ```lua
 local gumpSerial = Gumps.GetByText("Example Text")
 if gumpSerial ~= 0 then
-    print("Gump found with serial: " .. gumpSerial)
+    Messages.Print("Gump found with serial: " .. gumpSerial)
 else
-    print("Gump not found")
+    Messages.Print("Gump not found")
 end
 ```
+
+---
 
 ### `WaitForGump`
 
@@ -47,11 +49,13 @@ local gumpSerial = 123456
 local timeout = 5000  -- 5 seconds
 
 if Gumps.WaitForGump(gumpSerial, timeout) then
-    print("Gump appeared within the timeout period")
+    Messages.Print("Gump appeared within the timeout period")
 else
-    print("Gump did not appear within the timeout period")
+    Messages.Print("Gump did not appear within the timeout period")
 end
 ```
+
+---
 
 ### `IsActive`
 
@@ -71,11 +75,13 @@ Checks if a gump with the specified server serial is currently active.
 local gumpSerial = 123456
 
 if Gumps.IsActive(gumpSerial) then
-    print("Gump is active")
+    Messages.Print("Gump is active")
 else
-    print("Gump is not active")
+    Messages.Print("Gump is not active")
 end
 ```
+
+---
 
 ### `PressButton`
 
@@ -97,15 +103,10 @@ local gumpSerial = 123456
 local buttonId = 1
 
 if Gumps.PressButton(gumpSerial, buttonId) then
-    print("Button pressed successfully")
+    Messages.Print("Button pressed successfully")
 else
-    print("Failed to press button")
+    Messages.Print("Failed to press button")
 end
 ```
 
-## Additional Notes
-
-- Ensure that the framework's UIManager and GameActions are properly initialized and available before calling these methods.
-- The `WaitForGump` method includes a delay mechanism to periodically check for the gump's appearance, which might be useful in scenarios where gumps are loaded asynchronously.
-
-Feel free to integrate these methods into your Lua scripts as part of the larger framework for enhanced gump manipulation and interaction.
+---
