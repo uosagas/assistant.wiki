@@ -304,4 +304,54 @@ Turns the player character in a specific direction.
 
 #### Returns
 
-- `bool`: `true` if
+- `bool`: `true` if the player character is successfully turned, `false` otherwise.
+
+#### Example (Lua)
+
+```lua
+Player.Turn("North")
+```
+
+---
+
+### `Walk`
+
+Moves the player character in a specific direction.
+
+#### Parameters
+
+- `direction` (string): The direction to walk ("North", "South", "East", "West").
+
+#### Returns
+
+- `bool`: `true` if the player character successfully starts walking, `false` otherwise.
+
+#### Example (Lua)
+
+```lua
+Player.Walk("East")
+```
+
+---
+
+### `Run`
+
+Makes the player character run in a specific direction.
+
+#### Parameters
+
+- `direction` (string): The direction to run ("North", "South", "East", "West").
+
+#### Returns
+
+- `bool`: `true` if the player character successfully starts running, `false` otherwise.
+
+#### Example (Lua)
+
+```lua
+Player.Run("South")
+```
+
+## Note
+
+Please ensure that all necessary libraries and dependencies are properly imported and initialized before using these methods.
