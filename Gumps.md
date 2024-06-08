@@ -19,7 +19,7 @@ Finds a gump by searching for a specific text within its controls.
 #### Example (Lua)
 
 ```lua
-local gumpSerial = Gumps.GetByText("Example Text")
+gumpSerial = Gumps.GetByText("Example Text")
 if gumpSerial ~= 0 then
     Messages.Print("Gump found with serial: " .. gumpSerial)
 else
