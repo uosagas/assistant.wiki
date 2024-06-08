@@ -45,8 +45,8 @@ Waits for a gump with the specified server serial to appear within a given timeo
 #### Example (Lua)
 
 ```lua
-local gumpSerial = 123456
-local timeout = 5000  -- 5 seconds
+gumpSerial = 123456
+timeout = 5000  -- 5 seconds
 
 if Gumps.WaitForGump(gumpSerial, timeout) then
     Messages.Print("Gump appeared within the timeout period")
@@ -72,7 +72,7 @@ Checks if a gump with the specified server serial is currently active.
 #### Example (Lua)
 
 ```lua
-local gumpSerial = 123456
+gumpSerial = 123456
 
 if Gumps.IsActive(gumpSerial) then
     Messages.Print("Gump is active")
@@ -99,8 +99,8 @@ Simulates pressing a button on a gump.
 #### Example (Lua)
 
 ```lua
-local gumpSerial = 123456
-local buttonId = 1
+gumpSerial = 123456
+buttonId = 1
 
 if Gumps.PressButton(gumpSerial, buttonId) then
     Messages.Print("Button pressed successfully")
