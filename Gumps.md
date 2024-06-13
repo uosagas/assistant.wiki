@@ -40,12 +40,19 @@ Gumps.WaitForGump(gumpSerial, milliseconds)
 
 **Example**
 ```lua
--- Wait for a gump with a specific serial for up to 2 seconds
-gumpSerial = 123456
-if Gumps.WaitForGump(gumpSerial, 2000) then
-    Messages.Print('Gump found')
-else
-    Messages.Print('Gump not found')
+-- Find an item to use
+hammer = Items.FindBySerial(1076881147)
+-- If item is found use it
+if hammer ~= nil then
+	Messages.Print('found')
+	Player.UseObject(hammer.Serial)
+end
+-- Wait maximum 2 seconds for the gump to open
+if Gumps.WaitForGump(2653346093, 2000) then
+	Messages.Print('Gump opened!')
+	Pause(1000)
+        -- Sends a button click to the gump
+	Gumps.PressButton(2653346093, 21)
 end
 ```
 
