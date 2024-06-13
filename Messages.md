@@ -1,5 +1,3 @@
-Sure! Here is the documentation for the `Messages` class, formatted for a GitHub wiki in Markdown:
-
 ## Overview
 ```lua
 Messages.Print(message)
