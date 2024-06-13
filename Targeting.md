@@ -19,17 +19,17 @@ Targeting.Target(Serial)
 **Example**
 ```lua
 -- Find the mobile
-friendplayer = Mobiles.FindByName('Monkey')
+friendplayer = Mobiles.FindByName('Herald')
 -- If mobile is not found stop the script
 if friendplayer == nil then
-   break
+   return
 end
 -- Cast a spell 
-Spells.Cast('Healing')
+Spells.Cast('Heal')
 -- Wait for target by timeout of 2 seconds and on fail stop the script
 if not Targeting.WaitForTarget(2000) then
-   break
+   return
 end
 -- Target friend player
-Targeting.Target(friendplayer)
+Targeting.Target(friendplayer.Serial)
 ```
