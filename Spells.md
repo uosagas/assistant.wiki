@@ -32,7 +32,7 @@ Targeting.Target(friendplayer.Serial)
 ```
 
 ### List of Spells
-- Clumsy (1)
+- Clumsy
 - CreateFood
 - Feeblemind
 - Heal
@@ -96,7 +96,7 @@ Targeting.Target(friendplayer.Serial)
 - EarthElemental
 - FireElemental
 - WaterElemental
-- SongOfProvocation (701)
+- SongOfProvocation
 - SongOfPeacemaking
 - SongOfDiscordance
 - SongOfHealing
