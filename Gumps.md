@@ -90,12 +90,18 @@ Gumps.PressButton(gumpSerial, buttonId)
 
 **Example**
 ```lua
--- Press a button on a gump
-gumpSerial = 123456
-buttonId = 1
-if Gumps.PressButton(gumpSerial, buttonId) then
-    Messages.Print('Button pressed successfully')
-else
-    Messages.Print('Failed to press button')
+-- Find an item to use
+hammer = Items.FindBySerial(1076881147)
+-- If item is found use it
+if hammer ~= nil then
+	Messages.Print('found')
+	Player.UseObject(hammer.Serial)
+end
+-- Wait maximum 2 seconds for the gump to open
+if Gumps.WaitForGump(2653346093, 2000) then
+	Messages.Print('Gump opened!')
+	Pause(1000)
+        -- Sends a button click to the gump
+	Gumps.PressButton(2653346093, 21)
 end
 ```
