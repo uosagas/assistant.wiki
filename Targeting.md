@@ -1,4 +1,4 @@
-## Methods
+## Overview
 ```lua
 Targeting.Target(Serial)
 Targeting.TargetSelf()
@@ -6,7 +6,7 @@ Targeting.TargetLast()
 Targeting.WaitForTarget(Milliseconds)
 ```
 
-### Target
+## Target
 ```lua
 Targeting.Target(Serial)
 ```
