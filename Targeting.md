@@ -73,7 +73,7 @@ end
 Targeting.WaitForTarget(Milliseconds)
 ```
 **Parameters**<br/>
-`Numeric: Numeric value in milliseconds`
+`Numeric: Timeout as numeric value in milliseconds`
 
 **Returns**<br/>
 `Boolean: true on success, false on failure`
