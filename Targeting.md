@@ -18,7 +18,12 @@ Targeting.Target(Serial)
 
 **Example**
 ```lua
-if Targeting.Target(Serial) then
+friendplayer = 5698452
+
+Spells.Cast('Healing')
+Targeting.WaitForTarget(2000)
+
+if Targeting.Target(friendplayer) then
    Messages.Print('Successfully targeted!')
 end
 ```
