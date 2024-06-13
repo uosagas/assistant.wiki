@@ -11,10 +11,10 @@ Targeting.WaitForTarget(Milliseconds)
 Targeting.Target(Serial)
 ```
 **Parameters**
-Serial: Numeric value of the serial of an entity
+`Serial: Numeric value of the serial of an entity`
 
 **Returns**
-Boolean: true on success, false on failure
+`Boolean: true on success, false on failure`
 
 **Example**
 ```lua
