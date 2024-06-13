@@ -21,9 +21,9 @@ Gumps.GetByText(text)
 -- Get the serial of the gump containing the text 'Welcome'
 local gumpSerial = Gumps.GetByText('Welcome')
 if gumpSerial ~= 0 then
-    print('Gump found with serial: ' .. gumpSerial)
+    Messages.Print('Gump found with serial: ' .. gumpSerial)
 else
-    print('Gump not found')
+    Messages.Print('Gump not found')
 end
 ```
 
@@ -43,9 +43,9 @@ Gumps.WaitForGump(gumpSerial, milliseconds)
 -- Wait for a gump with a specific serial for up to 2 seconds
 local gumpSerial = 123456
 if Gumps.WaitForGump(gumpSerial, 2000) then
-    print('Gump found')
+    Messages.Print('Gump found')
 else
-    print('Gump not found')
+    Messages.Print('Gump not found')
 end
 ```
 
@@ -64,9 +64,9 @@ Gumps.IsActive(gumpSerial)
 -- Check if a gump with a specific serial is active
 local gumpSerial = 123456
 if Gumps.IsActive(gumpSerial) then
-    print('Gump is active')
+    Messages.Print('Gump is active')
 else
-    print('Gump is not active')
+    Messages.Print('Gump is not active')
 end
 ```
 
@@ -87,8 +87,8 @@ Gumps.PressButton(gumpSerial, buttonId)
 local gumpSerial = 123456
 local buttonId = 1
 if Gumps.PressButton(gumpSerial, buttonId) then
-    print('Button pressed successfully')
+    Messages.Print('Button pressed successfully')
 else
-    print('Failed to press button')
+    Messages.Print('Failed to press button')
 end
 ```
