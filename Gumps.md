@@ -19,7 +19,7 @@ Gumps.GetByText(text)
 **Example**
 ```lua
 -- Get the serial of the gump containing the text 'Welcome'
-local gumpSerial = Gumps.GetByText('Welcome')
+gumpSerial = Gumps.GetByText('Welcome')
 if gumpSerial ~= 0 then
     Messages.Print('Gump found with serial: ' .. gumpSerial)
 else
@@ -41,7 +41,7 @@ Gumps.WaitForGump(gumpSerial, milliseconds)
 **Example**
 ```lua
 -- Wait for a gump with a specific serial for up to 2 seconds
-local gumpSerial = 123456
+gumpSerial = 123456
 if Gumps.WaitForGump(gumpSerial, 2000) then
     Messages.Print('Gump found')
 else
@@ -62,7 +62,7 @@ Gumps.IsActive(gumpSerial)
 **Example**
 ```lua
 -- Check if a gump with a specific serial is active
-local gumpSerial = 123456
+gumpSerial = 123456
 if Gumps.IsActive(gumpSerial) then
     Messages.Print('Gump is active')
 else
@@ -84,8 +84,8 @@ Gumps.PressButton(gumpSerial, buttonId)
 **Example**
 ```lua
 -- Press a button on a gump
-local gumpSerial = 123456
-local buttonId = 1
+gumpSerial = 123456
+buttonId = 1
 if Gumps.PressButton(gumpSerial, buttonId) then
     Messages.Print('Button pressed successfully')
 else
