@@ -6,6 +6,9 @@ Gumps.IsActive(gumpSerial)
 Gumps.PressButton(gumpSerial, buttonId)
 ```
 
+![image](https://github.com/uosagas/assistant/assets/4610892/9940074e-5fae-4565-bf7e-fc20bcec881e)
+
+
 ## GetByText
 ```lua
 Gumps.GetByText(text)
