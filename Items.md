@@ -1,0 +1,161 @@
+## Overview
+```lua
+Items.FindByLayer(layer)
+Items.FindBySerial(serial)
+Items.FindByType(type)
+Items.FindByName(name)
+Items.FindByFilter(filter)
+```
+
+## FindByLayer
+```lua
+Items.FindByLayer(layer)
+```
+**Parameters**<br/>
+`layer: Numeric value representing the layer to search for the item`
+where layer is:
+`Invalid`: 1
+`OneHanded`: 2
+`TwoHanded`: 3
+`Shoes`: 4
+`Pants`: 5
+`Shirt`: 6
+`Helmet`: 7
+`Gloves`: 8
+`Ring`: 9
+`Talisman`: 10
+`Necklace`: 11
+`Hair`: 12
+`Waist`: 13
+`Torso`: 14
+`Bracelet`: 15
+`Face`: 16
+`Beard`: 17
+`Tunic`: 18
+`Earrings`: 19
+`Arms`: 20
+`Cloak`: 21
+`Backpack`: 22
+`Robe`: 23
+`Skirt`: 24
+`Legs`: 25
+`Mount`: 26
+`ShopBuyRestock`: 27
+`ShopBuy`: 28
+`ShopSell`: 29
+`Bank`: 30
+
+**Returns**<br/>
+`Table: Item table if the item is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the item in a specific layer
+item = Items.FindByLayer(5)
+if item ~= nil then
+    Messages.Print('Item found with serial: ' .. item.Serial)
+else
+    Messages.Print('Item not found')
+end
+```
+
+## FindBySerial
+```lua
+Items.FindBySerial(serial)
+```
+**Parameters**<br/>
+`serial: Numeric value representing the serial number of the item to search`
+
+**Returns**<br/>
+`Table: Item table if the item is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the item by its serial number
+item = Items.FindBySerial(123456)
+if item ~= nil then
+    Messages.Print('Item found at location x:'.. item.X..' y: '..item.Y)
+else
+    Messages.Print('Item not found')
+end
+```
+
+## FindByType
+```lua
+Items.FindByType(type)
+```
+**Parameters**<br/>
+`type: Numeric value representing the graphic type of the item to search`
+
+**Returns**<br/>
+`Table: Item table if the item is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the item by its type
+item = Items.FindByType(3854)
+if item ~= nil then
+    Messages.Print('Item found with serial: ' .. item.Serial)
+else
+    Messages.Print('Item not found')
+end
+```
+
+## FindByName
+```lua
+Items.FindByName(name)
+```
+**Parameters**<br/>
+`name: String value representing the name of the item to search`
+
+**Returns**<br/>
+`Table: Item table if the item is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the item by its name
+item = Items.FindByName('Katana')
+-- If item was found
+if item ~= nil then
+    Messages.Print('Item found with serial: ' .. item.Serial)
+else
+    Messages.Print('Item not found')
+end
+```
+
+## FindByFilter
+```lua
+Items.FindByFilter(filter)
+```
+**Parameters**<br/>
+`filter: Table containing filter criteria`
+
+**Returns**<br/>
+`Table: A table of Item tables that match the filter criteria`
+
+**Filter Options**
+- `corpse: Boolean (optional)`: Whether the item is a corpse
+- `container: Boolean (optional)`: Whether the item is a container
+- `movable: Boolean (optional)`: Whether the item is movable
+- `onground: Boolean (optional)`: Whether the item is on the ground
+- `name: String (optional)`: The name of the item
+- `rangemin: Integer (optional)`: The minimum range to search
+- `rangemax: Integer (optional)`: The maximum range to search
+- `graphics: Table of ushort (optional)`: A list of graphic types
+- `layers: Table of Layer (optional)`: A list of layers
+- `hues: Table of ushort (optional)`: A list of hues
+
+**Example**
+```lua
+-- Find items by filter criteria
+filter = {female=true, rangemax=5}
+
+liste = Mobiles.FindByFilter(filter)
+for index, mobile in ipairs(liste) do
+    Message.Print('Found mobile at location x:'..mobile.X..' y:'..mobile.y)
+end
+```
+Alternatively the filter can be directly passed as parameter instead defigning a variable in before:
+```lua
+liste = Mobiles.FindByFilter({female=true, rangemax=5})
+```
