@@ -19,6 +19,36 @@ Player.Turn(direction)
 Player.Walk(direction)
 Player.Run(direction)
 ```
+## Variables
+- **PhysicalResistance**: `Integer` - The player's physical resistance.
+- **FireResistance**: `Integer` - The player's fire resistance.
+- **ColdResistance**: `Integer` - The player's cold resistance.
+- **PoisonResistance**: `Integer` - The player's poison resistance.
+- **EnergyResistance**: `Integer` - The player's energy resistance.
+- **Str**: `Integer` - The player's strength.
+- **Dex**: `Integer` - The player's dexterity.
+- **Int**: `Integer` - The player's intelligence.
+- **Hits**: `Integer` - The player's current health points.
+- **HitsMax**: `Integer` - The player's maximum health points.
+- **DiffHits**: `Integer` - The difference between the player's maximum and current health points.
+- **Stam**: `Integer` - The player's current stamina.
+- **MaxStam**: `Integer` - The player's maximum stamina.
+- **Mana**: `Integer` - The player's current mana.
+- **MaxMana**: `Integer` - The player's maximum mana.
+- **Followers**: `Integer` - The number of creatures currently following the player.
+- **MaxFollowers**: `Integer` - The maximum number of creatures that can follow the player.
+- **Gold**: `Integer` - The amount of gold the player has.
+- **IsHidden**: `Boolean` - Indicates whether the player is hidden.
+- **Luck**: `Integer` - The player's luck.
+- **TithingPoints**: `Integer` - The player's tithing points.
+- **Weight**: `Integer` - The player's current weight.
+- **MaxWeight**: `Integer` - The player's maximum weight.
+- **DiffWeight**: `Integer` - The difference between the player's maximum and current weight.
+
+**Example**
+```lua
+Messages.Print('Location of myself is x:'..Player.X..' y:'..Player.Y)
+```
 
 ## Say
 ```lua
