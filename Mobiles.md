@@ -1,0 +1,109 @@
+## Overview
+```lua
+Mobiles.FindBySerial(serial)
+Mobiles.FindByType(type)
+Mobiles.FindByName(name)
+Mobiles.FindByFilter(filter)
+```
+
+## FindBySerial
+```lua
+Mobiles.FindBySerial(serial)
+```
+**Parameters**<br/>
+`serial: Numeric value representing the serial number of the mobile to search`
+
+**Returns**<br/>
+`Table: Mobile table if the mobile is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the mobile by its serial number
+mobile = Mobiles.FindBySerial(123456)
+if mobile ~= nil then
+    Messages.Print('Mobile found at location x:'.. mobile.X..' y: '..mobile.Y)
+else
+    Messages.Print('Mobile not found')
+end
+```
+
+## FindByType
+```lua
+Mobiles.FindByType(type)
+```
+**Parameters**<br/>
+`type: Numeric value representing the graphic type of the mobile to search`
+
+**Returns**<br/>
+`Table: Mobile table if the mobile is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the mobile by its type
+mobile = Mobiles.FindByType(3854)
+if mobile ~= nil then
+    Messages.Print('Mobile found with serial: ' .. mobile.Serial)
+else
+    Messages.Print('Mobile not found')
+end
+```
+
+## FindByName
+```lua
+Mobiles.FindByName(name)
+```
+**Parameters**<br/>
+`name: String value representing the name of the mobile to search`
+
+**Returns**<br/>
+`Table: Mobile table if the mobile is found, or nil if not found`
+
+**Example**
+```lua
+-- Find the mobile by its name
+mobile = Mobiles.FindByName('John')
+if mobile ~= nil then
+    Messages.Print('Mobile found with serial: ' .. mobile.Serial)
+else
+    Messages.Print('Mobile not found')
+end
+```
+
+## FindByFilter
+```lua
+Mobiles.FindByFilter(filter)
+```
+**Parameters**<br/>
+`filter: Table containing filter criteria`
+
+**Returns**<br/>
+`Table: A table of Mobile tables that match the filter criteria`
+
+**Filter Options**
+- `dead: Boolean (optional)`: Whether the mobile is dead
+- `female: Boolean (optional)`: Whether the mobile is female
+- `human: Boolean (optional)`: Whether the mobile is human
+- `poisoned: Boolean (optional)`: Whether the mobile is poisoned
+- `paralyzed: Boolean (optional)`: Whether the mobile is paralyzed
+- `rangemin: Integer (optional)`: The minimum range to search
+- `rangemax: Integer (optional)`: The maximum range to search
+- `names: Table of string (optional)`: A list of names
+- `hues: Table of ushort (optional)`: A list of hues
+- `bodies: Table of ushort (optional)`: A list of body types
+- `notorieties: Table of Notoriety (optional)`: A list of notoriety statuses
+- `serials: Table of ushort (optional)`: A list of serial numbers
+
+**Example**
+```lua
+-- Find mobiles by filter criteria
+filter = {female=true, rangemax=5}
+
+list = Mobiles.FindByFilter(filter)
+for index, mobile in ipairs(list) do
+    Messages.Print('Found mobile at location x:'..mobile.X..' y:'..mobile.Y)
+end
+```
+Alternatively, the filter can be directly passed as a parameter instead of defining a variable beforehand:
+```lua
+list = Mobiles.FindByFilter({female=true, rangemax=5})
+```
