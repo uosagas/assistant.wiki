@@ -12,8 +12,8 @@ Items.FindByFilter(filter)
 Items.FindByLayer(layer)
 ```
 **Parameters**<br/>
-`layer: Numeric value representing the layer to search for the item`
-where layer is:
+`layer: Numeric value representing the layer to search for the item`<br/>
+where layer is:<br/>
 `Invalid`: 1
 `OneHanded`: 2
 `TwoHanded`: 3
