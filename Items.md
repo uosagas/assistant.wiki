@@ -148,14 +148,14 @@ Items.FindByFilter(filter)
 **Example**
 ```lua
 -- Find items by filter criteria
-filter = {female=true, rangemax=5}
+filter = {corpse=true, rangemax=10}
 
-liste = Mobiles.FindByFilter(filter)
-for index, mobile in ipairs(liste) do
-    Message.Print('Found mobile at location x:'..mobile.X..' y:'..mobile.y)
+list = Items.FindByFilter(filter)
+for index, item in ipairs(list) do
+    Message.Print('Found corpse at location x:'..item.X..' y:'..item.y)
 end
 ```
 Alternatively the filter can be directly passed as parameter instead defigning a variable in before:
 ```lua
-liste = Mobiles.FindByFilter({female=true, rangemax=5})
+list = Items.FindByFilter({corpse=true, rangemax=10})
 ```
