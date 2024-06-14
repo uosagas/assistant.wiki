@@ -20,6 +20,10 @@ Player.Walk(direction)
 Player.Run(direction)
 ```
 ## Variables
+- **Serial**: `Integer` - The serial number of the entity.
+- **X**: `Integer` - The x-coordinate of the game object's position.
+- **Y**: `Integer` - The y-coordinate of the game object's position.
+- **Z**: `Integer` - The z-coordinate of the game object's position.
 - **PhysicalResistance**: `Integer` - The player's physical resistance.
 - **FireResistance**: `Integer` - The player's fire resistance.
 - **ColdResistance**: `Integer` - The player's cold resistance.
