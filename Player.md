@@ -11,6 +11,7 @@ Player.SayYell(message)
 Player.SayChat(message)
 Player.SayEmote(message)
 Player.UseObject(serial)
+Player.UseObjectByType(type)
 Player.ClickObject(serial)
 Player.Attack(serial)
 Player.ToggleFly()
@@ -202,6 +203,22 @@ Player.UseObject(serial)
 ```lua
 -- Use an object by serial
 Player.UseObject(123456)
+```
+
+## UseObjectByType
+```lua
+Player.UseObjectByType(type)
+```
+**Parameters**<br/>
+`type: Numeric value representing the type/graphic of the object to use`
+
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+-- Use an object by type
+Player.UseObjectByType(3178)
 ```
 
 ## ClickObject
