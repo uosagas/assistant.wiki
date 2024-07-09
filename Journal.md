@@ -17,7 +17,7 @@ Journal.Contains('your string to search')
 **Example**
 ```lua
 if Journal.Contains('Maj the weaponsmith') then
-	Messages.Print('found')
+   Messages.Print('found')
 end
 ```
 
@@ -31,7 +31,7 @@ Journal.Clear()
 **Example**
 ```lua
 if Journal.Contains('Maj the weaponsmith') then
-	Messages.Print('found')
+   Messages.Print('found')
 end
 Journal.Clear()
 ```
