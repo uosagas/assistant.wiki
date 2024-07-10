@@ -19,6 +19,9 @@ Player.ClearHands(command)
 Player.Turn(direction)
 Player.Walk(direction)
 Player.Run(direction)
+Player.Equip(serial)
+Player.PickUp(serial)
+Player.DropInBackpack()
 ```
 ## Variables
 - **Serial**: `Integer` - The serial number of the entity.
@@ -331,4 +334,49 @@ Player.Run(direction)
 ```lua
 -- Run the player to the north
 Player.Run("North")
+```
+
+## Equip
+```lua
+Player.Equip(serial)
+```
+**Parameters**<br/>
+`Serial: Numeric value representing the entity serial`
+
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+item = Items.FindByType(5486)
+Player.Equip(item.Serial)
+```
+
+## PickUp
+```lua
+Player.PickUp(serial)
+```
+**Parameters**<br/>
+`Serial: Numeric value representing the entity serial`
+
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+item = Items.FindByType(5486)
+Player.PickUp(item.Serial)
+```
+
+## DropInBackpack
+```lua
+Player.DropInBackpack()
+```
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+-- drops an item in the backpack if holding
+Player.DropInBackpack()
 ```
