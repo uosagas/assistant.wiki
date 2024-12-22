@@ -17,8 +17,6 @@ Player.Attack(serial)
 Player.ToggleFly()
 Player.ClearHands(command)
 Player.Turn(direction)
-Player.Walk(direction)
-Player.Run(direction)
 Player.Equip(serial)
 Player.PickUp(serial)
 Player.DropInBackpack()
@@ -304,37 +302,6 @@ Player.Turn(direction)
 Player.Turn("North")
 ```
 
-## Walk
-```lua
-Player.Walk(direction)
-```
-**Parameters**<br/>
-`direction: String value representing the direction to walk ("North", "South", "East", "West", "Up", "Down", "Left", "Right")`
-
-**Returns**<br/>
-`Boolean: True if the action is successful, false otherwise`
-
-**Example**
-```lua
--- Walk the player to the north
-Player.Walk("North")
-```
-
-## Run
-```lua
-Player.Run(direction)
-```
-**Parameters**<br/>
-`direction: String value representing the direction to run ("North", "South", "East", "West", "Up", "Down", "Left", "Right")`
-
-**Returns**<br/>
-`Boolean: True if the action is successful, false otherwise`
-
-**Example**
-```lua
--- Run the player to the north
-Player.Run("North")
-```
 
 ## Equip
 ```lua
