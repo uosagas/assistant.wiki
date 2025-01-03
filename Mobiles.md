@@ -85,6 +85,16 @@ Mobiles.FindByFilter(filter)
 **Returns**<br/>
 `Table: A table of Mobile tables that match the filter criteria`
 
+**Notoriety Flags**
+- Unknown = `0`,
+- Innocent = `1`,
+- Ally = `2`,
+- Gray = `3`,
+- Criminal = `4`,
+- Enemy = `5`,
+- Murderer = `6`,
+- Invulnerable = `7`
+
 **Filter Options**
 - `dead: Boolean (optional)`: Whether the mobile is dead
 - `female: Boolean (optional)`: Whether the mobile is female
@@ -102,7 +112,7 @@ Mobiles.FindByFilter(filter)
 **Example**
 ```lua
 -- Find mobiles by filter criteria
-filter = {female=true, rangemax=5}
+filter = {female=true, rangemax=5, notorieties={0,1,2,3}}
 
 list = Mobiles.FindByFilter(filter)
 for index, mobile in ipairs(list) do
