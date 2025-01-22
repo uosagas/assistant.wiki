@@ -21,35 +21,20 @@ Player.Equip(serial)
 Player.PickUp(serial)
 Player.DropInBackpack()
 ```
-## Variables
-- **Serial**: `Integer` - The serial number of the entity.
-- **X**: `Integer` - The x-coordinate of the game object's position.
-- **Y**: `Integer` - The y-coordinate of the game object's position.
-- **Z**: `Integer` - The z-coordinate of the game object's position.
-- **PhysicalResistance**: `Integer` - The player's physical resistance.
-- **FireResistance**: `Integer` - The player's fire resistance.
-- **ColdResistance**: `Integer` - The player's cold resistance.
-- **PoisonResistance**: `Integer` - The player's poison resistance.
-- **EnergyResistance**: `Integer` - The player's energy resistance.
-- **Str**: `Integer` - The player's strength.
-- **Dex**: `Integer` - The player's dexterity.
-- **Int**: `Integer` - The player's intelligence.
-- **Hits**: `Integer` - The player's current health points.
-- **HitsMax**: `Integer` - The player's maximum health points.
-- **DiffHits**: `Integer` - The difference between the player's maximum and current health points.
-- **Stam**: `Integer` - The player's current stamina.
-- **MaxStam**: `Integer` - The player's maximum stamina.
-- **Mana**: `Integer` - The player's current mana.
-- **MaxMana**: `Integer` - The player's maximum mana.
-- **Followers**: `Integer` - The number of creatures currently following the player.
-- **MaxFollowers**: `Integer` - The maximum number of creatures that can follow the player.
-- **Gold**: `Integer` - The amount of gold the player has.
-- **IsHidden**: `Boolean` - Indicates whether the player is hidden.
-- **Luck**: `Integer` - The player's luck.
-- **TithingPoints**: `Integer` - The player's tithing points.
-- **Weight**: `Integer` - The player's current weight.
-- **MaxWeight**: `Integer` - The player's maximum weight.
-- **DiffWeight**: `Integer` - The difference between the player's maximum and current weight.
+<html>
+<body>
+<!--StartFragment--><h3>GameObject</h3>
+Attribute | Type | Description
+-- | -- | --
+X | Integer | The x-coordinate of the game object's position.
+Y | Integer | The y-coordinate of the game object's position.
+Z | Integer | The z-coordinate of the game object's position.
+Hue | Integer | The hue or color of the game object.
+Graphic | Integer | The graphic ID representing the game object.
+
+<!--EndFragment-->
+</body>
+</html>
 
 **Example**
 ```lua
