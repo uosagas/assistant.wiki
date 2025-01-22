@@ -21,20 +21,16 @@ Player.Equip(serial)
 Player.PickUp(serial)
 Player.DropInBackpack()
 ```
-<html>
-<body>
-<!--StartFragment--><h3>GameObject</h3>
-Attribute | Type | Description
--- | -- | --
-X | Integer | The x-coordinate of the game object's position.
-Y | Integer | The y-coordinate of the game object's position.
-Z | Integer | The z-coordinate of the game object's position.
-Hue | Integer | The hue or color of the game object.
-Graphic | Integer | The graphic ID representing the game object.
+### Attributes
 
-<!--EndFragment-->
-</body>
-</html>
+| **Attribute** | **Type**  | **Description**                                                                 |
+|---------------|-----------|---------------------------------------------------------------------------------|
+| `X`           | `Integer` | The x-coordinate of the game object's position.                                 |
+| `Y`           | `Integer` | The y-coordinate of the game object's position.                                 |
+| `Z`           | `Integer` | The z-coordinate of the game object's position.                                 |
+| `Hue`         | `Integer` | The hue or color of the game object.                                            |
+| `Graphic`     | `Integer` | The graphic ID representing the game object.                                    |
+
 
 **Example**
 ```lua
