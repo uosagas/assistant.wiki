@@ -13,7 +13,36 @@ Mobiles.FindByFilter(filter)
 | `Y`           | `Integer` | The y-coordinate of the game object's position.                                 |
 | `Z`           | `Integer` | The z-coordinate of the game object's position.                                 |
 | `Hue`         | `Integer` | The hue or color of the game object.                                            |
-| `Graphic`     | `Integer` | The graphic ID representing the game object. 
+| `Graphic`     | `Integer` | The graphic ID representing the game object. |
+| `Name`            | `String`   | The name of the entity.                                                        |
+| `Serial`          | `Integer`  | The unique serial number of the entity.                                        |
+| `Distance`        | `Integer`  | The distance of the entity from the player.                                    |
+| `Direction`       | `String`   | The direction the entity is facing (e.g., North, South).                       |
+| `IsDestroyed`     | `Boolean`  | Indicates whether the entity is destroyed.                                     |
+| `Hits`                     | `Integer`   | The current health of the mobile.                              |
+| `HitsMax`                  | `Integer`   | The maximum health of the mobile.                              |
+| `DiffHits`                 | `Integer`   | The difference between the mobile's maximum and current health.|
+| `Stamina (Stam)`           | `Integer`   | The current stamina of the mobile.                             |
+| `MaxStam`                  | `Integer`   | The maximum stamina of the mobile.                             |
+| `Mana`                     | `Integer`   | The current mana of the mobile.                                |
+| `MaxMana`                  | `Integer`   | The maximum mana of the mobile.                                |
+| `IsRunning`                | `Boolean`   | Indicates whether the mobile is running.                       |
+| `IsParalyzed`              | `Boolean`   | Indicates whether the mobile is paralyzed.                     |
+| `IsDead`                   | `Boolean`   | Indicates whether the mobile is dead.                          |
+| `IsHidden`                 | `Boolean`   | Indicates whether the mobile is hidden.                        |
+| `IsPoisoned`               | `Boolean`   | Indicates whether the mobile is poisoned.                      |
+| `IsMounted`                | `Boolean`   | Indicates whether the mobile is mounted.                       |
+| `IsFlying`                 | `Boolean`   | Indicates whether the mobile is flying.                        |
+| `IsHuman`                  | `Boolean`   | Indicates whether the mobile is human.                         |
+| `IsGargoyle`               | `Boolean`   | Indicates whether the mobile is a gargoyle.                    |
+| `IsYellowHits`             | `Boolean`   | Indicates whether the mobile's health bar is yellow.           |
+| `IsRenamable`              | `Boolean`   | Indicates whether the mobile can be renamed.                   |
+| `IsFemale`                 | `Boolean`   | Indicates whether the mobile is female.                        |
+| `IgnoreCharacters`         | `Boolean`   | Indicates whether the mobile ignores other characters.         |
+| `NotorietyFlag`            | `String`    | The notoriety flag of the mobile (e.g., criminal).             |
+| `Race`                     | `String`    | The race of the mobile (e.g., human, elf).                     |
+| `Title`                    | `String`    | The title or profession of the mobile.                         |
+| `SpeedMode`                | `String`    | The speed mode of the mobile.                                  |
 
 ## FindBySerial
 ```lua
