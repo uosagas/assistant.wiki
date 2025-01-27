@@ -6,11 +6,14 @@ Mobiles.FindByName(name)
 Mobiles.FindByFilter(filter)
 ```
 
-## Variables
-- **Serial**: `Integer` - The serial number of the entity.
-- **X**: `Integer` - The x-coordinate of the game object's position.
-- **Y**: `Integer` - The y-coordinate of the game object's position.
-- **Z**: `Integer` - The z-coordinate of the game object's position.
+## Attributes
+| **Attribute** | **Type**  | **Description**                                                                 |
+|---------------|-----------|---------------------------------------------------------------------------------|
+| `X`           | `Integer` | The x-coordinate of the game object's position.                                 |
+| `Y`           | `Integer` | The y-coordinate of the game object's position.                                 |
+| `Z`           | `Integer` | The z-coordinate of the game object's position.                                 |
+| `Hue`         | `Integer` | The hue or color of the game object.                                            |
+| `Graphic`     | `Integer` | The graphic ID representing the game object. 
 
 ## FindBySerial
 ```lua
