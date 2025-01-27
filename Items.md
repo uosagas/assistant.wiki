@@ -7,11 +7,35 @@ Items.FindByName(name)
 Items.FindByFilter(filter)
 ```
 
-## Variables
-- **Serial**: `Integer` - The serial number of the entity.
-- **X**: `Integer` - The x-coordinate of the game object's position.
-- **Y**: `Integer` - The y-coordinate of the game object's position.
-- **Z**: `Integer` - The z-coordinate of the game object's position.
+## Attributes
+| **Attribute** | **Type**  | **Description**                                                                 |
+|---------------|-----------|---------------------------------------------------------------------------------|
+| `X`           | `Integer` | The x-coordinate of the game object's position.                                 |
+| `Y`           | `Integer` | The y-coordinate of the game object's position.                                 |
+| `Z`           | `Integer` | The z-coordinate of the game object's position.                                 |
+| `Hue`         | `Integer` | The hue or color of the game object.                                            |
+| `Graphic`     | `Integer` | The graphic ID representing the game object.                                    |
+| `Name`            | `String`   | The name of the entity.                                                        |
+| `Serial`          | `Integer`  | The unique serial number of the entity.                                        |
+| `Distance`        | `Integer`  | The distance of the entity from the player.                                    |
+| `Direction`       | `String`   | The direction the entity is facing (e.g., North, South).                       |
+| `IsDestroyed`     | `Boolean`  | Indicates whether the entity is destroyed.                                     |
+| `Amount`                   | `Integer`   | The number of items in the stack.                              |
+| `IsDamageable`             | `Boolean`   | Indicates whether the item can take damage.                    |
+| `IsCoin`                   | `Boolean`   | Indicates whether the item is a stack of coins.                |
+| `IsCorpse`                 | `Boolean`   | Indicates whether the item is a corpse.                        |
+| `IsEmpty`                  | `Boolean`   | Indicates whether the item has no contents.                    |
+| `IsLocked`                 | `Boolean`   | Indicates whether the item is locked.                          |
+| `IsHidden`                 | `Boolean`   | Indicates whether the item is hidden.                          |
+| `IsMulti`                  | `Boolean`   | Indicates whether the item is part of a multi-object (e.g., house, boat). |
+| `IsLootable`               | `Boolean`   | Indicates whether the item can be looted.                      |
+| `OnGround`                 | `Boolean`   | Indicates whether the item is on the ground.                   |
+| `DisplayedGraphic`         | `Integer`   | The displayed graphic ID of the item.                          |
+| `MultiGraphic`             | `Integer`   | The graphic ID for multi-objects the item represents.          |
+| `Layer`                    | `String`    | The layer the item is in (e.g., equipped layer).               |
+| `LightID`                  | `Integer`   | The light effect ID of the item.                               |
+| `Price`                    | `Integer`   | The price of the item.                                         |
+| `RootContainer`            | `Integer`   | The root container of the item.                                |
 
 ## FindByLayer
 ```lua
