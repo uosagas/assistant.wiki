@@ -379,6 +379,7 @@ or
 ```lua
 item = Items.FindByType(5486)
 Player.PickUp(item.Serial, 1000)
+```
 
 ## DropInBackpack
 ```lua
