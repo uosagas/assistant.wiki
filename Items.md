@@ -175,17 +175,54 @@ Items.FindByFilter(filter)
 - `layers: Table of Layer (optional)`: A list of layers
 - `hues: Table of ushort (optional)`: A list of hues
 
-**Example**
+**Simple Example**
 ```lua
--- Find items by filter criteria
-filter = {corpse=true, rangemax=10}
+---Finds and iterates over items in backpack what is type of clean bandage
+
+filter = {onground=false, graphics=0x0E21}
 
 list = Items.FindByFilter(filter)
 for index, item in ipairs(list) do
-    Message.Print('Found corpse at location x:'..item.X..' y:'..item.y)
+    Messages.Print('Found item at location x:'..item.X..' y:'..item.Y..' '..item.Name)
 end
 ```
 Alternatively the filter can be directly passed as parameter instead defigning a variable in before:
 ```lua
-list = Items.FindByFilter({corpse=true, rangemax=10})
+list = Items.FindByFilter({onground=false, graphics=0x0E21})
+```
+
+**Complexer Example (Simple Scavenger)**
+```lua
+--Finds and iterates over items in backpack what is type of clean bandage
+--=================
+-- SETUP HERE
+--=================
+itemsToSearchFor = {
+        0x0f7a, -- Black Pearl
+        0x0f7b, -- Blood Moss
+        0x0f86, -- Mandrake Root
+        0x0f84, -- Garlic
+        0x0f85, -- Ginseng
+        0x0f88, -- Nightshade
+        0x0f8d, -- Spider's Silk
+        0x0f8c, -- Sulphurous Ash
+       }
+
+--================
+-- MAIN ROUTINE
+--================
+while true do
+	filter = {onground=true, rangemax=2, graphics=itemsToSearchFor}
+	
+	list = Items.FindByFilter(filter)
+	for index, item in ipairs(list) do
+	    Messages.Print('Picking up '..item.Name..' at location x:'..item.X..' y:'..item.Y)
+	    Player.PickUp(item.Serial, 1000)
+	    Pause(100)
+	    Player.DropInBackpack()
+	    Pause(100)
+	end
+	-- Important Pause for CPU
+	Pause(150)
+end
 ```
