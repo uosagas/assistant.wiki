@@ -194,7 +194,6 @@ list = Items.FindByFilter({onground=false, graphics=0x0E21})
 **Complexer Example (Simple Scavenger)**
 You have to adjust the pauses between the calls to fit your needs.
 ```lua
---Finds and iterates over items in backpack what is type of clean bandage
 --=================
 -- SETUP HERE
 --=================
