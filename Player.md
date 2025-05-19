@@ -365,6 +365,7 @@ Player.PickUp(serial)
 ```
 **Parameters**<br/>
 `Serial: Numeric value representing the entity serial`
+`Amount: Numeric value representing the amount you want to pickup`
 
 **Returns**<br/>
 `Boolean: True if the action is successful, false otherwise`
@@ -374,6 +375,10 @@ Player.PickUp(serial)
 item = Items.FindByType(5486)
 Player.PickUp(item.Serial)
 ```
+or
+```lua
+item = Items.FindByType(5486)
+Player.PickUp(item.Serial, 1000)
 
 ## DropInBackpack
 ```lua
