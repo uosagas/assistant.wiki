@@ -20,6 +20,7 @@ Player.Turn(direction)
 Player.Equip(serial)
 Player.PickUp(serial)
 Player.DropInBackpack()
+Player.DropInContainer(serial)
 ```
 ### Attributes
 
