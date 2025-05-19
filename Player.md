@@ -393,3 +393,19 @@ Player.DropInBackpack()
 -- drops an item in the backpack if holding
 Player.DropInBackpack()
 ```
+
+## DropInContainer
+```lua
+Player.DropInContainer(serial)
+```
+**Parameters**<br/>
+`Serial: Numeric value representing the entity serial`
+
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+-- drops an item in the container by serial if holding
+Player.DropInContainer(1234567)
+```
