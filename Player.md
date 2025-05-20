@@ -21,6 +21,7 @@ Player.Equip(serial)
 Player.PickUp(serial)
 Player.DropInBackpack()
 Player.DropInContainer(serial)
+Player.ToggleWarMode()
 ```
 ### Attributes
 
@@ -409,4 +410,18 @@ Player.DropInContainer(serial)
 ```lua
 -- drops an item in the container by serial if holding
 Player.DropInContainer(1234567)
+```
+
+## ToggleWarMode
+```lua
+Player.ToggleWarMode()
+```
+
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+-- toggles the war mode of a player
+Player.ToggleWarMode()
 ```
