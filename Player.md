@@ -425,3 +425,17 @@ Player.ToggleWarMode()
 -- toggles the war mode of a player
 Player.ToggleWarMode()
 ```
+
+## PopPouch
+```lua
+Player.PopPouch()
+```
+
+**Returns**<br/>
+`Boolean: True if the action is successful, false otherwise`
+
+**Example**
+```lua
+-- pops a trapped pouch inside your backpack
+Player.PopPouch()
+```
