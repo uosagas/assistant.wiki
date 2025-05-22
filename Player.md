@@ -22,6 +22,7 @@ Player.PickUp(serial)
 Player.DropInBackpack()
 Player.DropInContainer(serial)
 Player.ToggleWarMode()
+Player.PopPouch()
 ```
 ### Attributes
 
