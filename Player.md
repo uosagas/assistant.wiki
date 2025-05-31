@@ -91,6 +91,7 @@ Player.PopPouch()
 | `DefenseChanceIncrease`    | `Integer`   | Bonus to the player's defense chance.                         |
 | `SpellDamageIncrease`      | `Integer`   | Bonus to the player's spell damage.                           |
 | `ReflectPhysicalDamage`    | `Integer`   | The percentage of physical damage reflected by the player.    |
+| `Backpack`    | `Item`   | Item representation of the player's backpack.    |
 
 
 
