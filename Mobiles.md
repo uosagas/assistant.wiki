@@ -4,6 +4,7 @@ Mobiles.FindBySerial(serial)
 Mobiles.FindByType(type)
 Mobiles.FindByName(name)
 Mobiles.FindByFilter(filter)
+Mobiles.Rename(serial, name)
 ```
 
 ## Attributes
@@ -154,4 +155,23 @@ end
 Alternatively, the filter can be directly passed as a parameter instead of defining a variable beforehand:
 ```lua
 list = Mobiles.FindByFilter({female=true, rangemax=5})
+```
+
+## Rename
+```lua
+Mobiles.Rename(serial, name)
+```
+**Parameters**<br/>
+`serial: Numeric value representing the serial number of the mobile`
+`name: String value representing the new name of the mobile`
+
+**Example**
+```lua
+-- Find the mobile by its name
+mobile = Mobiles.FindByName('a horse')
+if mobile ~= nil then
+    Mobiles.Rename(mobile.Serial, 'tamed')
+else
+    Messages.Print('Mobile not found')
+end
 ```
