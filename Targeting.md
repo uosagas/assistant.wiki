@@ -114,9 +114,6 @@ Targeting.SetLastTarget(Serial)
 **Parameters**<br/>
 `serial: Numeric value representing the serial number of the target`
 
-**Returns**<br/>
-`serial: the serial number of the last target`
-
 **Example**
 ```lua
 Targeting.SetLastTarget(123456)
@@ -130,9 +127,6 @@ Targeting.SetSelectedTarget(Serial)
 **Parameters**<br/>
 `serial: Numeric value representing the serial number of the target`
 
-**Returns**<br/>
-`serial: the serial number of the selected target`
-
 **Example**
 ```lua
 Targeting.SetSelectedTarget(123456)
@@ -144,12 +138,11 @@ A target cursor will occure and the function will return the serial of the targe
 Targeting.GetNewTarget()
 Targeting.GetNewTarget(5000)
 ```
+**Returns**<br/>
+`serial: the serial number of the selected target by cursor`
 
 **Parameters**<br/>
 `[optionally] numeric: Numeric value representing a timeout for selection in milliseconds` 
-
-**Returns**<br/>
-`Boolean: true on success, false on failure`
 
 **Example**
 ```lua
