@@ -6,6 +6,13 @@ Targeting.TargetLast()
 Targeting.WaitForTarget(Timeout in Milliseconds)
 ```
 
+### Attributes
+
+| **Attribute** | **Type**  | **Description**                                                                 |
+|---------------|-----------|---------------------------------------------------------------------------------|
+| `LastTarget`           | `Serial` | The serial number of the last target.                                 |
+| `SelectedTarget`           | `Serial` | The serial number of the selected target.                                 |
+
 ## Target
 ```lua
 Targeting.Target(Serial)
