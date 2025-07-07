@@ -106,3 +106,55 @@ end
 Targeting.Target(friendplayer.Serial)
 ```
 
+## SetLastTarget
+SetLastTarget is used to set the last target for the player. This is useful when you want to quickly re-target the last  target without having to search for it again. 
+```lua
+Targeting.SetLastTarget(Serial)
+```
+**Parameters**<br/>
+`serial: Numeric value representing the serial number of the target`
+
+**Returns**<br/>
+`serial: the serial number of the last target`
+
+**Example**
+```lua
+Targeting.SetLastTarget(123456)
+```
+
+## SetSelectedTarget
+SetSelectedTarget is used to set the currently selected target. 
+```lua
+Targeting.SetSelectedTarget(Serial)
+```
+**Parameters**<br/>
+`serial: Numeric value representing the serial number of the target`
+
+**Returns**<br/>
+`serial: the serial number of the selected target`
+
+**Example**
+```lua
+Targeting.SetSelectedTarget(123456)
+```
+
+## GetNewTarget
+A target cursor will occure and the function will return the serial of the target on select. This has a default timeout of 10s.
+```lua
+Targeting.GetNewTarget()
+Targeting.GetNewTarget(5000)
+```
+
+**Parameters**<br/>
+`[optionally] numeric: Numeric value representing a timeout for selection in milliseconds` 
+
+**Returns**<br/>
+`Boolean: true on success, false on failure`
+
+**Example**
+```lua
+local myTarget = Targeting.GetNewTarget() --or
+local myTarget = Targeting.GetNewTarget(5000)
+
+Messages.Print(myTarget)
+```
