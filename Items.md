@@ -36,6 +36,7 @@ Items.FindByFilter(filter)
 | `LightID`                  | `Integer`   | The light effect ID of the item.                               |
 | `Price`                    | `Integer`   | The price of the item.                                         |
 | `RootContainer`            | `Integer`   | The root container of the item.                                |
+| `Container`            | `Integer`   | The container of the item.                                |
 | `Properties`            | `String`   | Returns a string of the item's properties                          |
 
 ## FindByLayer
