@@ -4,6 +4,9 @@ Targeting.Target(Serial)
 Targeting.TargetSelf()
 Targeting.TargetLast()
 Targeting.WaitForTarget(Timeout in Milliseconds)
+Targeting.SetLastTarget(Serial)
+Targeting.SetSelectedTarget(Serial)
+Targeting.GetNewTarget()
 ```
 
 ### Attributes
@@ -102,3 +105,4 @@ end
 -- Target friend player
 Targeting.Target(friendplayer.Serial)
 ```
+
