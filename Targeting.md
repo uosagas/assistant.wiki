@@ -7,6 +7,7 @@ Targeting.WaitForTarget(Timeout in Milliseconds)
 Targeting.SetLastTarget(Serial)
 Targeting.SetSelectedTarget(Serial)
 Targeting.GetNewTarget()
+Targeting.GetNewTarget(Timeout in Milliseconds)
 ```
 
 ### Attributes
@@ -136,7 +137,7 @@ Targeting.SetSelectedTarget(123456)
 A target cursor will occure and the function will return the serial of the target on select. This has a default timeout of 10s.
 ```lua
 Targeting.GetNewTarget()
-Targeting.GetNewTarget(5000)
+Targeting.GetNewTarget(Timeout in Milliseconds)
 ```
 **Returns**<br/>
 `serial: the serial number of the selected target by cursor`
