@@ -97,7 +97,7 @@ Checks if a window with the given name exists.
 
 ```lua
 if UI.WindowExists('mainWindow') then
-    print("Window exists!")
+    Messages.Print("Window exists!")
 end
 ```
 
@@ -107,7 +107,7 @@ Returns the number of created windows.
 - **Returns:** number (integer)
 
 ```lua
-print("Total windows: " .. UI.GetWindowCount())
+Messages.Print("Total windows: " .. UI.GetWindowCount())
 ```
 
 ## Window Management
@@ -220,7 +220,7 @@ local button = window:AddButton(x, y, text, [width], [height])
 ```lua
 local button = window:AddButton(10, 10, 'Click Me', 100, 30)
 button:SetOnClick(function()
-    print("Button clicked!")
+    Messages.Print("Button clicked!")
 end)
 ```
 
@@ -267,7 +267,7 @@ local textBox = window:AddTextBox(x, y, width, [initialText])
 ```lua
 local textBox = window:AddTextBox(10, 80, 200, 'Enter name...')
 textBox:SetOnTextChanged(function(newText)
-    print("Text changed to: " .. newText)
+    Messages.Print("Text changed to: " .. newText)
 end)
 ```
 
@@ -294,9 +294,9 @@ local checkbox = window:AddCheckbox(x, y, text, [initialChecked])
 local checkbox = window:AddCheckbox(10, 110, 'Enable feature', false)
 checkbox:SetOnCheckedChanged(function(isChecked)
     if isChecked then
-        print("Feature enabled!")
+        Messages.Print("Feature enabled!")
     else
-        print("Feature disabled!")
+        Messages.Print("Feature disabled!")
     end
 end)
 ```
@@ -326,7 +326,7 @@ local slider = window:AddSlider(x, y, width, [minValue], [maxValue], [initialVal
 ```lua
 local slider = window:AddSlider(10, 140, 200, 0, 100, 50)
 slider:SetOnValueChanged(function(value)
-    print("Slider value: " .. value)
+    Messages.Print("Slider value: " .. value)
 end)
 ```
 
@@ -371,7 +371,7 @@ Events are handled through callback functions set on controls. Each control type
 ```lua
 button:SetOnClick(function()
     -- No parameters
-    print("Button clicked!")
+    Messages.Print("Button clicked!")
 end)
 ```
 
@@ -379,7 +379,7 @@ end)
 ```lua
 textBox:SetOnTextChanged(function(newText)
     -- Receives: new text string
-    print("New text: " .. newText)
+    Messages.Print("New text: " .. newText)
 end)
 ```
 
@@ -388,9 +388,9 @@ end)
 checkbox:SetOnCheckedChanged(function(isChecked)
     -- Receives: boolean checked state
     if isChecked then
-        print("Checked!")
+        Messages.Print("Checked!")
     else
-        print("Unchecked!")
+        Messages.Print("Unchecked!")
     end
 end)
 ```
@@ -399,7 +399,7 @@ end)
 ```lua
 slider:SetOnValueChanged(function(value)
     -- Receives: numeric value
-    print("Value: " .. value)
+    Messages.Print("Value: " .. value)
 end)
 ```
 
@@ -729,7 +729,7 @@ local window = UI.GetWindow('myWindow')
 if window then
     window:Show()
 else
-    print("Window not found!")
+    Messages.Print("Window not found!")
 end
 ```
 
